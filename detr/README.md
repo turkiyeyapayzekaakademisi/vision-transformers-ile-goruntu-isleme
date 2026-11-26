@@ -30,8 +30,8 @@ işlemleri gerçekleştirilecektir.
 | **Pretrained DETR Modelinin Hazırlanması** | COCO üzerinde pretrained `facebook/detr-resnet-50` modeli yüklenecektir. |
 | **DETR ile Object Detection** | Görüntü üzerinde sınıf ve bounding box tahminleri oluşturulacaktır. |
 | **Object Query Çıktılarının İncelenmesi** | DETR tarafından üretilen 100 object query analiz edilecektir. |
-| **Confidence Threshold Karşılaştırması** | `0.50`, `0.70` ve `0.90` threshold değerlerinin detection sonuçlarına etkisi incelenecektir. |
 | **Detection Sonuçlarının Görselleştirilmesi** | Bounding box, sınıf ve confidence bilgileri görüntü üzerinde gösterilecektir. |
+| **Confidence Threshold Karşılaştırması** | `0.50`, `0.70` ve `0.90` threshold değerlerinin detection sonuçlarına etkisi incelenecektir. |
 
 ---
 
