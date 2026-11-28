@@ -15,7 +15,7 @@ SenseTime/deformable-detr-with-box-refine
 # Proje Akışı
 
 ```text
-input.jpg
+input.png
     ↓
 Pretrained Deformable DETR
     ↓
@@ -44,7 +44,7 @@ Projede iki temel çıktı oluşturulur:
 ```text
 deformable-detr-project/
 │
-├── input.jpg
+├── input.png
 ├── outputs/
 │
 ├── requirements.txt
@@ -61,7 +61,7 @@ requirements.txt
 config.py
 → Model, threshold ve dosya ayarlarını içerir.
 
-input.jpg
+input.png
 → Nesne tespiti yapılacak girdi görüntüsüdür.
 
 deformable_detr.py
@@ -151,7 +151,7 @@ Model COCO üzerinde pretrained olarak kullanılmaktadır.
 Proje klasöründe:
 
 ```text
-input.jpg
+input.png
 ```
 
 isimli bir görüntü bulunmalıdır.
@@ -167,7 +167,7 @@ Temel ayarlar `config.py` dosyasında bulunmaktadır.
 ```python
 MODEL_NAME = "SenseTime/deformable-detr-with-box-refine"
 
-INPUT_IMAGE = "input.jpg"
+INPUT_IMAGE = "input.png"
 
 CONFIDENCE_THRESHOLD = 0.70
 
@@ -183,7 +183,7 @@ OUTPUT_DIR = "outputs"
 Pretrained image processor ve Deformable DETR modeli yüklenir.
 
 ```text
-input.jpg
+input.png
     ↓
 Image Processor
     ↓
@@ -316,7 +316,7 @@ komutunu çalıştırın.
 Program sırasıyla:
 
 ```text
-1. input.jpg görüntüsünü yükler
+1. input.png görüntüsünü yükler
 2. Pretrained Deformable DETR modelini yükler
 3. Görüntüyü modele uygun formata dönüştürür
 4. Inference gerçekleştirir
@@ -360,7 +360,7 @@ Proje tamamlandığında klasör yapısı:
 ```text
 deformable-detr-project/
 │
-├── input.jpg
+├── input.png
 │
 ├── outputs/
 │   ├── deformable_detr_detection.png
