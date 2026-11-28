@@ -1,6 +1,6 @@
 # RT-DETR ile Gerçek Zamanlı Nesne Tespiti
 
-Bu projede COCO veri seti üzerinde önceden eğitilmiş **RT-DETR-R18 (Real-Time DEtection TRansformer)** modeli kullanılarak trafik videosu üzerinde kare bazlı nesne tespiti gerçekleştirilmektedir.
+Bu projede COCO veri seti üzerinde önceden eğitilmiş **RT-DETR-R18 (Real-Time DEtection TRansformer)** modeli kullanılarak  videosu üzerinde kare bazlı nesne tespiti gerçekleştirilmektedir.
 
 Tespit edilen nesnelerin bounding box, sınıf ve confidence bilgileri video üzerine çizilir. Ayrıca inference süresi, FPS ve uçtan uca işleme performansı ölçülür. Projede eğitim veya fine-tuning yapılmaz; tüm işlemler CPU üzerinde gerçekleştirilir.
 
@@ -10,7 +10,7 @@ Proje aşağıdaki uygulama aşamalarından oluşur. Bu aşamalar kod içerisind
 
 | Aşama | Yapılacak İşlem |
 |---|---|
-| **Trafik Videosunu ve RT-DETR Modelini Hazırlama** | Pretrained model ve image processor yüklenir; VideoCapture ve VideoWriter hazırlanır. |
+| ** Video ve RT-DETR Modelini Hazırlama** | Pretrained model ve image processor yüklenir; VideoCapture ve VideoWriter hazırlanır. |
 | **OpenCV ile Video Karelerinin İşlenmesi** | Video kareleri sırayla okunur, BGR formatından RGB formatına dönüştürülür ve modele uygun tensor hazırlanır. |
 | **RT-DETR ile Nesne Tespiti, Inference Süresi ve FPS Hesaplama** | Inference gerçekleştirilir, post-processing ile sınıf, confidence ve bounding box sonuçları alınır; süre ve FPS hesaplanır. |
 | **Detection Sonuçlarının Görselleştirilmesi ve Video Olarak Kaydedilmesi** | Detection ve performans bilgileri kare üzerine çizilir ve işlenen kare çıktı videosuna eklenir. |
@@ -73,7 +73,7 @@ rt-detr-project/
 
 | Dosya | Görevi |
 |---|---|
-| `input.mp4` | Nesne tespiti yapılacak trafik videosu. |
+| `input.mp4` | Nesne tespiti yapılacak  videosu. |
 | `requirements.txt` | Proje bağımlılıkları. |
 | `config.py` | Model, görüntü boyutu, threshold ve dosya yolu ayarları. |
 | `rt_detr.py` | Video işleme, nesne tespiti, görselleştirme ve performans analizi. |
@@ -94,7 +94,7 @@ rt-detr-project/
 
 Model ve image processor ilk çalıştırmada Hugging Face üzerinden indirilir; bunun için internet bağlantısı gerekir.
 
-Girdi olarak yaklaşık 20–30 saniyelik, araçların ve yayaların bulunduğu bir trafik videosu kullanılır. Video, proje klasörüne `input.mp4` adıyla eklenmelidir. Video üzerinde önceden çizilmiş detection kutularının bulunmaması tercih edilir.
+Girdi olarak yaklaşık 20–30 saniyelik, araçların ve yayaların bulunduğu bir  videosu kullanılır. Video, proje klasörüne `input.mp4` adıyla eklenmelidir. Video üzerinde önceden çizilmiş detection kutularının bulunmaması tercih edilir.
 
 ## 4. Proje Parametreleri
 
@@ -127,7 +127,7 @@ PERFORMANCE_PLOT = "outputs/rt_detr_performance.png"
 
 ```mermaid
 flowchart TD
-    A[Trafik videosunu ve RT-DETR modelini hazırlama] --> B[OpenCV ile sıradaki kareyi okuma]
+    A[ videosunu ve RT-DETR modelini hazırlama] --> B[OpenCV ile sıradaki kareyi okuma]
     B --> C{Kare var mı?}
     C -->|Evet| D[BGR - RGB dönüşümü ve preprocessing]
     D --> E[RT-DETR inference ve post-processing]
