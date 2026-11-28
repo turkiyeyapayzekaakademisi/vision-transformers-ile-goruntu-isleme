@@ -1,0 +1,17 @@
+# RT-DETR modelini çalıştırmak ve tensor işlemlerini gerçekleştirmek için kullanılır.
+torch
+
+# Görüntü dönüşümleri ve vision model bağımlılıkları için kullanılır.
+torchvision
+
+# Pretrained RT-DETR modelini ve image processor'ı yüklemek için kullanılır.
+transformers>=5.0.0
+
+# Video okuma, görüntü işleme, bounding box çizme ve video kaydetme için kullanılır.
+opencv-python
+
+# Görüntü işleme ve image processor bağımlılıkları için kullanılır.
+Pillow
+
+# Inference süresi ve FPS grafiklerini oluşturmak için kullanılır.
+matplotlib
