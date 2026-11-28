@@ -10,7 +10,7 @@ Proje aşağıdaki uygulama aşamalarından oluşur. Bu aşamalar kod içerisind
 
 | Aşama | Yapılacak İşlem |
 |---|---|
-| ** Video ve RT-DETR Modelini Hazırlama** | Pretrained model ve image processor yüklenir; VideoCapture ve VideoWriter hazırlanır. |
+| **Video ve RT-DETR Modelini Hazırlama** | Pretrained model ve image processor yüklenir; VideoCapture ve VideoWriter hazırlanır. |
 | **OpenCV ile Video Karelerinin İşlenmesi** | Video kareleri sırayla okunur, BGR formatından RGB formatına dönüştürülür ve modele uygun tensor hazırlanır. |
 | **RT-DETR ile Nesne Tespiti, Inference Süresi ve FPS Hesaplama** | Inference gerçekleştirilir, post-processing ile sınıf, confidence ve bounding box sonuçları alınır; süre ve FPS hesaplanır. |
 | **Detection Sonuçlarının Görselleştirilmesi ve Video Olarak Kaydedilmesi** | Detection ve performans bilgileri kare üzerine çizilir ve işlenen kare çıktı videosuna eklenir. |
