@@ -1,0 +1,17 @@
+# SegFormer modelini çalıştırmak ve tensor işlemlerini yapmak için kullanılır.
+torch
+
+# Görüntü dönüşümleri ve vision model bağımlılıkları için kullanılır.
+torchvision
+
+# Pretrained SegFormer modelini ve image processor'ı yüklemek için kullanılır.
+transformers>=5.0.0,<6.0.0
+
+# Görüntü dosyalarını okumak ve kaydetmek için kullanılır.
+Pillow
+
+# Piksel bazlı sınıf maskesi ve alan hesaplamaları için kullanılır.
+numpy
+
+# Segmentation sonuçlarını ve sınıf dağılımlarını görselleştirmek için kullanılır.
+matplotlib
