@@ -1,0 +1,14 @@
+# Grounding DINO modelini çalıştırmak ve tensor işlemlerini gerçekleştirmek için kullanılır.
+torch
+
+# Görüntü dönüşümleri ve vision model bağımlılıkları için kullanılır.
+torchvision
+
+# Pretrained Grounding DINO modelini ve processor'ı yüklemek için kullanılır.
+transformers>=5.0.0,<6.0.0
+
+# Görüntü dosyalarını okumak ve RGB formatına dönüştürmek için kullanılır.
+Pillow
+
+# Bounding box çizmek ve detection sonuçlarını görselleştirmek için kullanılır.
+matplotlib
