@@ -1,0 +1,20 @@
+# Model inference ve tensor işlemleri için kullanılır.
+torch>=2.6
+
+# Görüntü dönüşümleri ve vision model bağımlılıkları için kullanılır.
+torchvision
+
+# Pretrained Mask2Former modellerini ve processor'ları yüklemek için kullanılır.
+transformers==5.5.1
+
+# Modelin görüntü işleme bağımlılıkları için kullanılır.
+scipy
+
+# Görüntüleri okumak ve kaydetmek için kullanılır.
+Pillow
+
+# Piksel maskelerini ve renkli görüntüleri oluşturmak için kullanılır.
+numpy
+
+# Segmentation sonuçlarını görselleştirmek için kullanılır.
+matplotlib
