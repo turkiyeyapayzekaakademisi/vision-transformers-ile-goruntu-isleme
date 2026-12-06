@@ -122,19 +122,3 @@ CPU/RAM yükünü sınırlamak için varsayılan olarak her 3. kareden biri, en 
 | outputs/segmentation_overlay.png | Orijinal görüntü üzerinde renkli maske. |
 | outputs/mask_candidates.png | Maske adayları ve kalite skorlarının karşılaştırılması. |
 | outputs/video_segmentation.mp4 | Seçilen nesnenin maskesinin video boyunca gösterimi. |
-
-## Kaynaklar
-
-- [SAM 2.1 Hiera Tiny model kartı](https://huggingface.co/facebook/sam2.1-hiera-tiny)
-- [Transformers 5.8.1 SAM 2](https://huggingface.co/docs/transformers/v5.8.1/model_doc/sam2)
-- [Transformers 5.8.1 SAM 2 Video](https://huggingface.co/docs/transformers/v5.8.1/model_doc/sam2_video)
-
-## Kod açıklamaları
-
-Dört Python dosyasındaki her işlem satırından önce Türkçe açıklama bulunur. Açıklamalar model girdilerini, tensor işlemlerini, mouse olaylarını, maske üretimini, video hafızasını ve çıktıların kaydedilmesini adım adım anlatır.
-
-## Test durumu
-
-Python sözdizimi kontrol edilmiştir. Gerçek pretrained inference ve yerel OpenCV GUI çalıştırılmamıştır. İlk çalıştırmada sonuçlar doğrulanmalıdır.
-
-Bu açıklamalı sürümde Python sözdizimi ve önceki sürümle AST eşitliği doğrulanmıştır; çalışma mantığı değiştirilmemiştir.
