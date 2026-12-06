@@ -1,0 +1,14 @@
+# Model inference ve tensor işlemleri.
+torch>=2.4
+# Görüntü ve video processor bağımlılıkları.
+torchvision
+# SAM 2.1 görüntü ve video modelleri.
+transformers==5.8.1
+# Görüntü dosyalarını okuma ve kaydetme.
+Pillow
+# Maske ve piksel işlemleri.
+numpy
+# İnteraktif görüntü ve video işlemleri.
+opencv-python
+# Alternatif maskeleri karşılaştırma.
+matplotlib
