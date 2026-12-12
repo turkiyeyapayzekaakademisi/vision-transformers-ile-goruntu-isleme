@@ -1,0 +1,12 @@
+# CPU üzerinde model inference ve tensor işlemleri için kullanılır.
+torch>=2.6,<3
+# Görüntü işleme ve Transformers vision bağımlılıkları için kullanılır.
+torchvision
+# Pretrained DPT modeli ve image processor için kullanılır.
+transformers>=5.0.0,<6.0.0
+# RGB görüntüleri okumak ve PNG dosyalarını kaydetmek için kullanılır.
+Pillow
+# Derinlik dizileri ve sayısal hesaplamalar için kullanılır.
+numpy
+# 2D/3D grafikler ve interaktif mouse seçimi için kullanılır.
+matplotlib>=3.8
