@@ -147,15 +147,3 @@ Predicted Action: dribbling basketball
 | `outputs/predictions.png` | En yüksek skorlu aktivite ve Top-5 sınıf olasılık grafiği. |
 
 Yeni bir video denemek için `input.mp4` dosyasını değiştirip tekrar çalıştırın. Çıktılar aynı adlarla yeniden yazılır. Model tek bir video klibini sınıflandırır; hareketin başlangıç ve bitiş zamanlarını veya nesne konumlarını tahmin etmez. Uzun videolarda eşit aralıklı örnekleme kısa aktiviteleri kaçırabilir. Softmax skorları gerçek doğruluk ölçümü değildir ve model 400 sınıftan birini seçmeye çalışır; bilinmeyen aktiviteyi güvenilir biçimde reddetmez.
-
-## Kaynaklar
-
-- [Model ve lisans](https://huggingface.co/facebook/timesformer-base-finetuned-k400)
-- [Checkpoint konfigürasyonu](https://huggingface.co/facebook/timesformer-base-finetuned-k400/blob/main/config.json)
-- [Processor konfigürasyonu](https://huggingface.co/facebook/timesformer-base-finetuned-k400/blob/main/preprocessor_config.json)
-- [TimeSformer dokümantasyonu](https://huggingface.co/docs/transformers/v4.47.1/model_doc/timesformer)
-- [TimeSformer makalesi](https://arxiv.org/abs/2102.05095)
-
-## Test durumu
-
-Python sözdizimi, kısa sentetik MP4 ile kare örnekleme ve grafik kaydetme fonksiyonları kontrol edilmiştir. Gerçek pretrained model ağırlıklarıyla inference ve Windows ortamında uçtan uca çalışma bu ortamda test edilmemiştir. Girdi video dosyası ZIP'e dahil değildir.
