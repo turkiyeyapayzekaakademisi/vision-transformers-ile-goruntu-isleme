@@ -10,7 +10,8 @@ import torch
 import matplotlib.pyplot as plt
 # Proje ayarlarını ayrı konfigürasyon dosyasından alıyoruz.
 from config import MODEL_NAME, INPUT_VIDEO, NUM_FRAMES, TOP_K, OUTPUT_DIR
-
+# Pretrained model ve processor sınıflarını içe aktarıyoruz.
+from transformers import AutoImageProcessor, TimesformerForVideoClassification
 
 # ============================================================
 # OPENCV İLE VIDEO OKUMA VE FRAME SAMPLING
@@ -157,8 +158,7 @@ def main():
         raise FileNotFoundError(f"Videoyu şu konuma ekleyin: {video_path}")
     # Çıktı klasörünü yoksa oluşturuyoruz.
     output_dir.mkdir(parents=True, exist_ok=True)
-    # Pretrained model ve processor sınıflarını içe aktarıyoruz.
-    from transformers import AutoImageProcessor, TimesformerForVideoClassification
+
     # İlk çalıştırmada model dosyalarının indirilebileceğini bildiriyoruz.
     print("\n========== MODEL LOADING ==========", flush=True)
     # Checkpoint'in kendi resize, crop ve normalization ayarlarını yüklüyoruz.
