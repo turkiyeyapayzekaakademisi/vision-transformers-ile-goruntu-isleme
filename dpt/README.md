@@ -189,7 +189,3 @@ Point 1 | X: 310 | Y: 820 | Raw: 12.5000 | Relative Inverse Depth: 0.9100
 ```
 
 Gerçek skorlar model inference sonucuna bağlıdır. Ground-truth derinlik verisi olmadığı için metrik doğruluk değerlendirmesi yapılmaz.
-
-## Test durumu
-
-Python sözdizimi, tensor yeniden boyutlandırma, normalizasyon, statik grafik kaydetme ve interaktif olay işleme temsili sayısal veriler ile kontrol edilmiştir. Bu paket oluşturulurken pretrained model indirilerek gerçek inference çalıştırılmamıştır. Gerçek sonuç görselleri ilk çalıştırmada oluşturulacaktır.
