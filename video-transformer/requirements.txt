@@ -1,0 +1,14 @@
+# Model inference ve tensor işlemleri; .bin checkpoint için en az PyTorch 2.6.
+torch>=2.6,<3
+# PyTorch ile uyumlu görüntü işleme bileşenleri.
+torchvision
+# Pretrained TimeSformer ve image processor API'si.
+transformers>=4.57,<5
+# MP4 videoları okumak ve RGB kareler oluşturmak için.
+opencv-python>=4.8,<5
+# Eşit aralıklı kare indekslerini hesaplamak için.
+numpy>=1.24,<3
+# Image processor'ın görüntü işleme bağımlılığı.
+Pillow
+# Örneklenen kareleri ve tahminleri grafik olarak kaydetmek için.
+matplotlib>=3.7,<4
